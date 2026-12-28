@@ -1,9 +1,18 @@
 class Student:
    college = "BMSIT"
    
+    
+#    def name(self):
+#         print(f"My name is Nandish")
+    
+#    def age(self):
+#         print("I am 23 yeasr old")
+    
+#    def course(self):
+#         print("Ai FSD and Gen Ai")
         
    def stu_details(self):
-       self.name="Nandish"
+       self.name="Rahul"
        self.age="23"
        self.course="Ai FSD and Gen Ai"
     
@@ -15,5 +24,8 @@ class Student:
 
 stu = Student()
 
+# stu.name()
+# stu.age()
+# stu.course()
 stu.stu_details()
 stu.display()

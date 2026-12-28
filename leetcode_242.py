@@ -4,9 +4,9 @@ def anagram(s,t):
         return False
     
     for i in s:
-        if s.count(i) != t.count(i):
-            return False
-    return True
+        if s.count(i) == t.count(i):
+            return True
+    return False
 
 s =input("Enter a word : ")
 t = input("Enter a word : ")

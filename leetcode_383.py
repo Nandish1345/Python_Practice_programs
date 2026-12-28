@@ -1,4 +1,3 @@
-
 def moveZeroes(nums):
         j = 0
 
@@ -10,8 +9,9 @@ def moveZeroes(nums):
         while j < len(nums):
             nums[j] = 0
             j += 1
+        
+        return nums
 
 nums = list(map(int, input( "Enter a munber :").split()))
-moveZeroes(nums)
 
-print(nums)
+print(moveZeroes(nums))
